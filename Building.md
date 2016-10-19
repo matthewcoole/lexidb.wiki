@@ -7,11 +7,12 @@
 
 ## Steps
 1. Clone the lexiDB repository;
-```git
-git clone https://github.com/matthewcoole/lexidb.git
+```shell
+~$ git clone https://github.com/matthewcoole/lexidb.git
 ```
-1. cd to lexiDB root directory. Build & install the maven modules;
-```maven
-mvn clean install
+
+2. cd to lexiDB root directory. Build & install the maven modules;
+```shell
+~$ mvn clean install
 ```
 
