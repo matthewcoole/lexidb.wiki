@@ -1,10 +1,18 @@
 # Building
 
-lexiDB is built using [Apache Maven](https://maven.apache.org/). Download & install [here](https://maven.apache.org/download.cgi).
+## Prerequisites
+* [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Apache Maven](https://maven.apache.org/)
+* [Git](https://git-scm.com/)
 
-Once install clone the lexiDB repository (requires [Git](https://git-scm.com/)) using;
-
+## Steps
+1. Clone the lexiDB repository;
 ```git
 git clone https://github.com/matthewcoole/lexidb.git
+```
+
+2. cd to lexiDB root directory. Build & install the maven modules;
+```maven
+mvn clean install
 ```
 
