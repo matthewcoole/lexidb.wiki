@@ -2,6 +2,6 @@
 
 ## Getting Started
 These pages contain information on building, deploying & using lexiDB.
-* [Building](https://github.com/matthewcoole/lexidb/wiki/Building)
-* [Deploying](https://github.com/matthewcoole/lexidb/wiki/Deploying)
-* [Usage](https://github.com/matthewcoole/lexidb/wiki/Usage)
+* [Building lexiDB](https://github.com/matthewcoole/lexidb/wiki/Building-lexiDB)
+* [Deploying lexiDB](https://github.com/matthewcoole/lexidb/wiki/Deploying-lexiDB)
+* [lexiDB Usage](https://github.com/matthewcoole/lexidb/wiki/lexiDB-Usage)
