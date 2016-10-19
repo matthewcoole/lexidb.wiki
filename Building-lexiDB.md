@@ -16,4 +16,4 @@
 
         ~/lexidb$ mvn clean install
 
-Next: [Deploying](https://github.com/matthewcoole/lexidb/wiki/Deploying)
+Next: [Deploying lexiDB](https://github.com/matthewcoole/lexidb/wiki/Deploying)
