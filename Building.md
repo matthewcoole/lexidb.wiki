@@ -12,10 +12,9 @@
 ```
 
 2. Change to the lexiDB root directory;
-
 ```shell
 ~$ cd lexidb
-
+```
 
 3. Build & install the maven modules;
 ```shell
