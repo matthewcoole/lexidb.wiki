@@ -11,8 +11,14 @@
 ~$ git clone https://github.com/matthewcoole/lexidb.git
 ```
 
-2. cd to lexiDB root directory. Build & install the maven modules;
+2. Change to the lexiDB root directory;
+
 ```shell
-~$ mvn clean install
+~$ cd lexidb
+
+
+3. Build & install the maven modules;
+```shell
+~/lexidb$ mvn clean install
 ```
 
