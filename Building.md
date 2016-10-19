@@ -7,7 +7,9 @@
 
 ## Steps
 1. Clone the lexiDB repository; 
-        ```~$ git clone https://github.com/matthewcoole/lexidb.git```
+        ```shell
+         ~$ git clone https://github.com/matthewcoole/lexidb.git
+        ```
 
 2. Change to the lexiDB root directory; 
 `~$ cd lexidb`
