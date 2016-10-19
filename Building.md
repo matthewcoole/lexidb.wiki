@@ -17,3 +17,5 @@
 3. Build & install the maven modules; 
 
         ~/lexidb$ mvn clean install
+
+Next: [Deploying](https://github.com/matthewcoole/lexidb/wiki/Deploying)
