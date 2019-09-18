@@ -1,1 +1,0 @@
-Previous: [Deploying lexiDB](https://github.com/matthewcoole/lexidb/wiki/Deploying-lexiDB)
