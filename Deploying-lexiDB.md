@@ -1,1 +1,0 @@
-Previous: [Building lexiDB](https://github.com/matthewcoole/lexidb/wiki/Building-lexiDB) | Next: [lexiDB Usage](https://github.com/matthewcoole/lexidb/wiki/lexiDB-Usage)
