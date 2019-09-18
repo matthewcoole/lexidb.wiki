@@ -1,7 +1,7 @@
 ## Prerequisites
-* [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Apache Maven](https://maven.apache.org/)
 * [Git](https://git-scm.com/)
+* [Java 12](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html)
+* [Gradle](https://gradle.org/)
 
 ## Steps
 1. Clone the lexiDB repository; 
@@ -12,8 +12,8 @@
 
         ~$ cd lexidb
 
-3. Build & install the maven modules; 
+3. Build & install /w gradle; 
 
-        ~/lexidb$ mvn clean install
+        ~/lexidb$ gradle build
 
 Next: [Deploying lexiDB](https://github.com/matthewcoole/lexidb/wiki/Deploying-lexiDB)
