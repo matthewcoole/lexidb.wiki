@@ -1,5 +1,6 @@
 - Basics
   - [Getting started](https://github.com/matthewcoole/lexidb/wiki/Getting-started)
+  - [Create a corpus](https://github.com/matthewcoole/lexidb/wiki/Create-a-corpus)
 - Schema
   - [Creating a schema](https://github.com/matthewcoole/lexidb/wiki/Create-a-corpus)
 - Query
