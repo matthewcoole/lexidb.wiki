@@ -1,7 +1,7 @@
 # Querying
 
 ## Basic Usage
-A `GET` request can be made to the endpoint [http://localhost:1189/mycorpus/query](http://localhost:1189/mycorpus/query). The body of the request should be in the form of a JSON query;
+A `POST` request can be made to the endpoint [http://localhost:1189/mycorpus/query](http://localhost:1189/mycorpus/query). The body of the request should be in the form of a JSON query;
 
 ```http request
 POST /mycorpus/query
