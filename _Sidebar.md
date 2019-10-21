@@ -4,5 +4,6 @@
 - Schema
   - [Creating a schema](https://github.com/matthewcoole/lexidb/wiki/Creating-a-schema)
 - Query
+  - [Query Syntax](https://github.com/matthewcoole/lexidb/wiki/Query-Syntax)
   - [Querying](https://github.com/matthewcoole/lexidb/wiki/Querying)
   - [NGrams](https://github.com/matthewcoole/lexidb/wiki/NGrams)
